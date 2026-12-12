@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "work": "Projects",
+    "services": "Services",
+    "studio": "Studio",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "home": "Home"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "language": "Language"
+  },
+  "meta": {
+    "home": {
+      "title": "Architecture, to scale",
+      "description": "Architectural model-making studio in Yerevan, Armenia."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Architectural model projects by MASSTAB STUDIO."
+    },
+    "studio": {
+      "title": "Studio",
+      "description": "About MASSTAB STUDIO, a model-making studio in Yerevan."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact MASSTAB STUDIO in Yerevan."
+    }
+  },
+  "common": {
+    "city": "Yerevan, Armenia",
+    "inProgress": "This page is being built.",
+    "notFound": "Page not found",
+    "scroll": "Scroll",
+    "top": "Back to top"
+  },
+  "home": {
+    "heroLine": "Architecture, to scale",
+    "intro": "MASSTAB is an architectural model-making studio in Yerevan. We make models of buildings, cities, interiors, landscapes, industry and exhibitions.",
+    "count": "completed projects",
+    "featured": "Featured projects",
+    "servicesTitle": "Services",
+    "aboutTitle": "A drawing explains. A model lets you walk around it.",
+    "allProjects": "All projects",
+    "project": "Project",
+    "inquiry": "Send an inquiry",
+    "more": "About the studio",
+    "heroAlt": "Architectural model by MASSTAB STUDIO",
+    "studioAlt": "Architectural model photographed for MASSTAB STUDIO",
+    "srTitle": "architectural model-making studio in Yerevan"
+  },
+  "studio": {
+    "about": "MASSTAB STUDIO works from Yerevan, Armenia, with more than 20 completed projects across architecture, urban planning, interiors, landscape, industry and exhibitions.",
+    "location": "Location",
+    "practice": "Practice",
+    "practiceValue": "Architectural model-making"
+  },
+  "contact": {
+    "title": "Tell us what you want to see in miniature.",
+    "text": "Write to us on Instagram with your drawings or an idea of the project.",
+    "instagram": "Message on Instagram",
+    "copy": "Copy handle",
+    "copied": "Copied"
+  },
+  "projects": {
+    "pending": "Project details to follow"
+  },
+  "categories": {
+    "arch": "Architectural Models",
+    "urban": "Urban Planning Models",
+    "interior": "Interior Models",
+    "landscape": "Landscape Models",
+    "industrial": "Industrial Models",
+    "exhibition": "Exhibition Models"
+  },
+  "categoryText": {
+    "arch": "Buildings, their volumes and facades.",
+    "urban": "Districts, streets and the space between buildings.",
+    "interior": "Rooms and layouts seen from above.",
+    "landscape": "Terrain, planting and the lie of the land.",
+    "industrial": "Plants, equipment and production sites.",
+    "exhibition": "Models made to be shown to an audience."
+  }
+}

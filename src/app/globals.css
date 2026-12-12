@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Design tokens carried over from the prototype */
+@theme {
+  --color-stone: #cfc8bd;
+  --color-ink: #1d1b18;
+  --color-night: #12110f;
+  --color-chalk: #f1ede6;
+  --color-timber: #c29a66;
+  --ease-studio: cubic-bezier(0.16, 1, 0.3, 1);
+}
+@theme inline {
+  --font-sans: var(--font-manrope), var(--font-sans-hy), system-ui, sans-serif;
+  --font-display: var(--font-serif-display), var(--font-serif-hy), Georgia, serif;
+}
+
+@layer base {
+  :root { color-scheme: dark; }
+  body { background: var(--color-night); color: var(--color-chalk); }
+  button { cursor: pointer; }
+  :focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+}
+
+@layer components {
+  .gutter {
+    padding-left: max(20px, 4vw, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, 4vw, env(safe-area-inset-right, 0px));
+  }
+  .wrap { margin-inline: auto; width: 100%; max-width: 1600px; }
+  .display, .wordmark { font-family: var(--font-display); font-weight: 300; }
+  .display { letter-spacing: -0.01em; text-wrap: balance; overflow-wrap: break-word; }
+  .mark { font-size: 14.2vw; line-height: 1; letter-spacing: 0.02em; white-space: nowrap; font-weight: 200; }
+  .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.22em; }
+  .link {
+    background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+    transition: background-size 0.5s;
+    padding-block: 4px;
+  }
+  .link:hover, .link[aria-current="page"] { background-size: 100% 1px; }
+  .frame {
+    border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+    background-image:
+      linear-gradient(currentColor, currentColor), linear-gradient(currentColor, currentColor);
+    background-size: 32px 1px, 1px 32px;
+    background-position: center calc(50% - 28px), center calc(50% - 28px);
+    background-repeat: no-repeat;
+  }
+  .ruler {
+    height: 22px;
+    opacity: 0.45;
+    border-bottom: 1px solid currentColor;
+    background:
+      repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 100px) bottom / 100% 22px no-repeat,
+      repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 10px) bottom / 100% 9px no-repeat;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .link { transition: none; }
+}
