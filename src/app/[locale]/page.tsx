@@ -16,7 +16,7 @@ export default async function HomePage({ params }: LocaleParams) {
   return (
     <>
       <Hero
-        image={<Photo folder="site" name="hero" alt={t.home.heroAlt} sizes="100vw" priority position={site.focus.hero} />}
+        image={<Photo folder="site" name="hero" alt={t.home.heroAlt} sizes="105vw" priority position={site.focus.hero} />}
         name={site.name}
         srTitle={t.home.srTitle}
         line={t.home.heroLine}

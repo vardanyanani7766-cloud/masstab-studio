@@ -1,6 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Photo } from "@/components/media/Photo";
 import { featuredProjects } from "@/content/projects";
+import { getProjectCover } from "@/content/project-images";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { Reveal } from "./Reveal";
@@ -25,16 +26,20 @@ export function FeaturedProjects({ locale, t }: { locale: Locale; t: Dictionary 
           {featuredProjects.map((project, i) => {
             const { cell, ratio, sizes } = layout[i % layout.length];
             const title = project.title?.[locale] ?? `${t.home.project} ${String(i + 1).padStart(2, "0")}`;
+            const cover = getProjectCover(project.slug);
+            if (!cover) throw new Error(`Missing project cover image for ${project.slug}`);
             return (
-              <figure key={project.slug} className={`min-w-0 ${cell}`}>
-                <Reveal className={ratio}>
-                  <Photo folder={`projects/${project.slug}`} name="cover" alt={title} sizes={sizes} tone="light" />
-                </Reveal>
-                <figcaption className="mt-4 flex flex-wrap items-baseline justify-between gap-2 border-t border-ink/20 pt-3">
-                  <h3 className="display text-2xl md:text-3xl">{title}</h3>
-                  <span className="label opacity-65">{project.category ? t.categories[project.category] : t.projects.pending}</span>
-                </figcaption>
-              </figure>
+              <Link key={project.slug} href={`/${locale}/projects/${project.slug}`} className={`block min-w-0 ${cell}`}>
+                <figure>
+                  <Reveal className={ratio}>
+                    <Image src={cover.src} alt={title} fill sizes={sizes} className="object-cover" />
+                  </Reveal>
+                  <figcaption className="mt-4 flex flex-wrap items-baseline justify-between gap-2 border-t border-ink/20 pt-3">
+                    <h3 className="display text-2xl md:text-3xl">{title}</h3>
+                    {project.category && <span className="label">{t.categories[project.category]}</span>}
+                  </figcaption>
+                </figure>
+              </Link>
             );
           })}
         </div>

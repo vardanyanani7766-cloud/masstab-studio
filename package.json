@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "generate:project-images": "node scripts/generate-project-image-manifest.mjs",
+    "predev": "npm run generate:project-images",
     "dev": "next dev",
+    "prebuild": "npm run generate:project-images",
     "build": "next build",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit"

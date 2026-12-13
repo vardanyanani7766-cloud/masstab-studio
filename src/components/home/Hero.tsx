@@ -18,7 +18,9 @@ export function Hero({ image, name, srTitle, line, city, scroll }: Props) {
   return (
     <section ref={ref} data-hero className="relative h-[180svh] bg-night">
       <div className="sticky top-0 h-svh overflow-hidden text-chalk">
-        <motion.div className="absolute inset-0" style={{ scale }}>{image}</motion.div>
+        <motion.div className="absolute inset-0" style={{ scale }}>
+          <div className="absolute left-0 top-[-2.5%] h-[105%] w-[105%]">{image}</div>
+        </motion.div>
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-linear-to-b from-night/70 via-night/10 to-night/85" />
         <motion.div aria-hidden className="pointer-events-none absolute inset-0 bg-night" style={{ opacity: shade }} />
         <h1 className="absolute inset-x-0 top-[14svh]">

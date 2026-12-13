@@ -13,9 +13,9 @@ export function ContactSection({ locale, t }: { locale: Locale; t: Dictionary })
     <section className="bg-night pt-28 text-chalk md:pt-48">
       <div className="gutter wrap">
         <h2 className="display max-w-[16ch] text-[clamp(2.1rem,6vw,6rem)] leading-[1.15]">{t.contact.title}</h2>
-        <p className="mt-8 max-w-md text-chalk/70">{t.contact.text}</p>
+        <p className="mt-8 max-w-md text-chalk">{t.contact.text}</p>
         <div className="mt-10 flex flex-wrap gap-4">
-          <Link href={`/${locale}/contact`} className="label flex min-h-14 items-center bg-chalk px-8 text-ink transition-colors hover:bg-timber">
+          <Link href={`/${locale}/contact`} className="label flex min-h-14 items-center bg-white px-8 text-ink transition-colors hover:bg-white">
             {t.home.inquiry}
           </Link>
           {messengers.map((item) => (

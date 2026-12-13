@@ -60,7 +60,7 @@ export function Header({ locale, nav, languageLabel }: Props) {
 
   return (
     <>
-      <motion.div aria-hidden className="fixed left-0 top-0 z-50 h-px w-full origin-left bg-timber" style={{ scaleX: bar }} />
+      <motion.div aria-hidden className="fixed left-0 top-0 z-50 h-px w-full origin-left bg-black" style={{ scaleX: bar }} />
       <header
         className={`fixed inset-x-0 top-0 z-40 pt-[env(safe-area-inset-top,0px)] transition-colors duration-500 ${
           solid && !open ? "bg-stone text-ink" : "text-chalk"

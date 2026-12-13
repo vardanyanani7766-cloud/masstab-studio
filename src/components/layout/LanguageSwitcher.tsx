@@ -21,7 +21,7 @@ export function LanguageSwitcher({ locale, label }: { locale: Locale; label: str
           aria-current={item === locale ? "true" : undefined}
           onClick={() => remember(item)}
           className={`label flex min-h-11 min-w-11 items-center justify-center ${
-            item === locale ? "underline underline-offset-8" : "opacity-55 hover:opacity-100"
+            item === locale ? "underline underline-offset-8" : ""
           }`}
         >
           {localeLabels[item].short}

@@ -17,7 +17,7 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary }) {
           </a>
         </nav>
         <div aria-hidden className="wordmark mark mt-24 text-center">{site.shortName}</div>
-        <div className="label mt-8 flex flex-wrap justify-between gap-4 text-chalk/55">
+        <div className="label mt-8 flex flex-wrap justify-between gap-4 text-chalk">
           <span>© {new Date().getFullYear()} {site.name}</span>
           <span>{t.common.city}</span>
           <a href="#main" className="link">{t.common.top} ↑</a>

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   robots: { index: site.indexable, follow: site.indexable },
 };
 
-export const viewport: Viewport = { themeColor: "#12110f", viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: "#FFFFFF", viewportFit: "cover" };
 
 export default async function LocaleLayout({ children, params }: LocaleParams & { children: React.ReactNode }) {
   const locale = await resolveLocale(params);
@@ -27,7 +27,7 @@ export default async function LocaleLayout({ children, params }: LocaleParams & 
     <html lang={locale} className={fontVariables}>
       <body className="flex min-h-svh flex-col font-sans antialiased">
         <MotionProvider>
-          <a href="#main" className="label sr-only bg-chalk text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:p-4">
+          <a href="#main" className="label sr-only bg-white text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:p-4">
             {t.a11y.skip}
           </a>
           <Header locale={locale} nav={t.nav} languageLabel={t.a11y.language} />

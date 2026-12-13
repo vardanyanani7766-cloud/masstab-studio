@@ -2,11 +2,10 @@
 
 /* Design tokens carried over from the prototype */
 @theme {
-  --color-stone: #cfc8bd;
-  --color-ink: #1d1b18;
-  --color-night: #12110f;
-  --color-chalk: #f1ede6;
-  --color-timber: #c29a66;
+  --color-stone: #ffffff;
+  --color-ink: #000000;
+  --color-night: #ffffff;
+  --color-chalk: #000000;
   --ease-studio: cubic-bezier(0.16, 1, 0.3, 1);
 }
 @theme inline {
@@ -15,8 +14,8 @@
 }
 
 @layer base {
-  :root { color-scheme: dark; }
-  body { background: var(--color-night); color: var(--color-chalk); }
+  :root { color-scheme: light; }
+  body { background: #ffffff; color: #000000; }
   button { cursor: pointer; }
   :focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
 }

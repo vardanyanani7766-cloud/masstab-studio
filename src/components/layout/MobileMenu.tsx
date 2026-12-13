@@ -17,7 +17,7 @@ export function MobileMenu({ items, onNavigate, children }: Props) {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="gutter fixed inset-0 z-30 flex flex-col overflow-y-auto bg-ink pb-[max(24px,env(safe-area-inset-bottom))] pt-24 text-chalk lg:hidden"
+      className="gutter fixed inset-0 z-30 flex flex-col overflow-y-auto bg-white pb-[max(24px,env(safe-area-inset-bottom))] pt-24 text-chalk lg:hidden"
     >
       <nav className="my-auto flex flex-col items-start">
         {items.map((item, i) => (
